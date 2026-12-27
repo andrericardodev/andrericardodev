@@ -11,7 +11,3 @@
 | **Mobile** | Kotlin, Android, Flutter, Dart |
 | **Dados e infraestrutura** | PostgreSQL, Supabase, Docker, GitHub Actions |
 | **Testes e qualidade** | JUnit, Vitest, JaCoCo, SonarQube, ESLint, Detekt |
-
-## 🌱 No momento
-
-Estou aprofundando meus estudos em back-end com Java e Spring Boot, na construção do AlgaShop.
